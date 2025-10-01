@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# IDE configs
+.vscode/
+
+# Environment variables
+.env
+
+# Large files (optional, agar nahi chahiye to hata de)
+*.pkl
+*.csv
+*.ipynb_checkpoints/
